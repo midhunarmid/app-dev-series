@@ -46,7 +46,7 @@ app (session 18), and again in Flutter (sessions 21–26).
 
 - **Android projects:** Android Studio (recent stable), JDK 17+, Android SDK 36.
   Open a `solution/` or `starter/` folder directly in Android Studio.
-- **Flutter projects:** Flutter stable (3.44 or newer). Run `flutter pub get`, then
+- **Flutter projects:** Flutter 3.44 (CI pins 3.44.0; newer versions may need `freezed`/`bloc_test` upgrades). Run `flutter pub get`, then
   `dart run build_runner build` where the README says so.
 - **Mock server (sessions 15+ and 24+):** Node.js 18+. See [mock-server](mock-server).
 

@@ -23,7 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
-        with: { channel: stable, cache: true }
+        # Pinned: the version these projects were built and tested with (deck 29: pin it, upgrade in a PR).
+        with: { channel: stable, flutter-version: 3.44.0, cache: true }
       - name: "Solution: analyze and test"
         working-directory: ${{ matrix.session }}/solution
         run: |
