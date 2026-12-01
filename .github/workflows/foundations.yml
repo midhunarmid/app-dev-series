@@ -1,0 +1,40 @@
+# Repo CI: the Kotlin foundations projects and the mock server.
+# The s07 starter's tests fail on purpose (they find the bugs), so starters only compile.
+name: Foundations
+on:
+  pull_request:
+    paths: ['foundations/**', 'mock-server/**', '.github/workflows/foundations.yml']
+  push:
+    branches: [main]
+    paths: ['foundations/**', 'mock-server/**', '.github/workflows/foundations.yml']
+
+jobs:
+  kotlin:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        session: [foundations/s05-manual-di, foundations/s07-async-bugs, foundations/s08-testing]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Solution tests
+        working-directory: ${{ matrix.session }}/solution
+        run: bash ./gradlew test --console=plain
+      - name: Starter compiles
+        working-directory: ${{ matrix.session }}/starter
+        run: bash ./gradlew testClasses --console=plain
+
+  mock-server:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - working-directory: mock-server
+        run: |
+          node server.js & sleep 1
+          curl -sf "http://localhost:8080/v1/orders?page=1" | grep -q '"id":"1001"'
+          test "$(curl -s -o /dev/null -w '%{http_code}' -X POST http://localhost:8080/v1/orders/1001/cancel)" = 409

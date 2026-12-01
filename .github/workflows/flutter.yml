@@ -1,0 +1,42 @@
+# Repo CI: analyzes every Flutter/Dart project; runs tests on solutions.
+# Some starters fail their tests on purpose (s20), so starters are only analyzed.
+name: Flutter
+on:
+  pull_request:
+    paths: ['flutter/**', 'foundations/s03-signup-refactor/**', 'mock-server/fixtures/**', '.github/workflows/flutter.yml']
+  push:
+    branches: [main]
+    paths: ['flutter/**', 'foundations/s03-signup-refactor/**', 'mock-server/fixtures/**', '.github/workflows/flutter.yml']
+concurrency:
+  group: flutter-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        session: [flutter/s19-dart-basics, flutter/s20-render-jank, flutter/s21-adaptive, flutter/s22-state-mgmt,
+                  flutter/s23-go-router, flutter/s24-dio-json, flutter/s25-offline, flutter/s26-platform-channels,
+                  foundations/s03-signup-refactor]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - name: "Solution: analyze and test"
+        working-directory: ${{ matrix.session }}/solution
+        run: |
+          if grep -q "sdk: flutter" pubspec.yaml; then
+            flutter pub get && flutter analyze --no-fatal-infos && flutter test
+          else
+            dart pub get && dart analyze --fatal-warnings && dart test
+          fi
+      - name: "Starter: analyze only"
+        working-directory: ${{ matrix.session }}/starter
+        run: |
+          if grep -q "sdk: flutter" pubspec.yaml; then
+            flutter pub get && flutter analyze --no-fatal-infos --no-fatal-warnings
+          else
+            dart pub get && dart analyze
+          fi

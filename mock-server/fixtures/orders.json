@@ -1,0 +1,814 @@
+[
+  {
+    "id": "1001",
+    "order_number": "A-1001",
+    "title": "Assam tea, 500 g",
+    "status": "shipped",
+    "total_minor": 34900,
+    "currency": "INR",
+    "placed_at": "2026-11-02T09:15:00Z",
+    "note": "Leave at the door",
+    "tracking_url": "https://track.example.com/A-1001",
+    "items": [
+      {
+        "sku": "TEA-ASM-500",
+        "name": "Assam tea, 500 g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1002",
+    "order_number": "A-1002",
+    "title": "Ceramic mug",
+    "status": "placed",
+    "total_minor": 49900,
+    "currency": "INR",
+    "placed_at": "2026-11-05T14:02:00Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "MUG-CER-01",
+        "name": "Ceramic mug",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1003",
+    "order_number": "A-1003",
+    "title": "Chai masala",
+    "status": "on_hold",
+    "total_minor": 19900,
+    "currency": "INR",
+    "placed_at": "2026-11-07T08:40:00Z",
+    "note": "Gift wrap",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SPC-CHAI-100",
+        "name": "Chai masala",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1004",
+    "order_number": "A-1004",
+    "title": "Steel tumbler",
+    "status": "delivered",
+    "total_minor": 59900,
+    "currency": "INR",
+    "placed_at": "2026-10-28T17:20:00Z",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "TMB-STL-01",
+        "name": "Steel tumbler",
+        "qty": 1
+      }
+    ],
+    "extra_field_from_new_backend": {
+      "tier": "gold"
+    }
+  },
+  {
+    "id": "1005",
+    "order_number": "A-1005",
+    "title": "Darjeeling tea, 250 g",
+    "status": "placed",
+    "total_minor": 28400,
+    "currency": "INR",
+    "placed_at": "2026-10-06T13:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-5",
+        "name": "Darjeeling tea, 250 g",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1006",
+    "order_number": "A-1006",
+    "title": "Tea strainer",
+    "status": "shipped",
+    "total_minor": 32100,
+    "currency": "INR",
+    "placed_at": "2026-10-07T14:00:00.000Z",
+    "note": null,
+    "tracking_url": "https://track.example.com/A-1006",
+    "items": [
+      {
+        "sku": "SKU-6",
+        "name": "Tea strainer",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1007",
+    "order_number": "A-1007",
+    "title": "Cardamom pods",
+    "status": "delivered",
+    "total_minor": 35800,
+    "currency": "INR",
+    "placed_at": "2026-10-08T15:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-7",
+        "name": "Cardamom pods",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1008",
+    "order_number": "A-1008",
+    "title": "Bamboo tray",
+    "status": "placed",
+    "total_minor": 39500,
+    "currency": "INR",
+    "placed_at": "2026-10-09T16:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-8",
+        "name": "Bamboo tray",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1009",
+    "order_number": "A-1009",
+    "title": "Honey, 1 kg",
+    "status": "shipped",
+    "total_minor": 43200,
+    "currency": "INR",
+    "placed_at": "2026-10-10T17:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-9",
+        "name": "Honey, 1 kg",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1010",
+    "order_number": "A-1010",
+    "title": "Green tea, 100 bags",
+    "status": "placed",
+    "total_minor": 46900,
+    "currency": "INR",
+    "placed_at": "2026-10-11T08:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-10",
+        "name": "Green tea, 100 bags",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1011",
+    "order_number": "A-1011",
+    "title": "Ginger biscuits",
+    "status": "shipped",
+    "total_minor": 50600,
+    "currency": "INR",
+    "placed_at": "2026-10-12T09:00:00.000Z",
+    "note": null,
+    "tracking_url": "https://track.example.com/A-1011",
+    "items": [
+      {
+        "sku": "SKU-11",
+        "name": "Ginger biscuits",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1012",
+    "order_number": "A-1012",
+    "title": "Glass teapot",
+    "status": "delivered",
+    "total_minor": 54300,
+    "currency": "INR",
+    "placed_at": "2026-10-13T10:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-12",
+        "name": "Glass teapot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1013",
+    "order_number": "A-1013",
+    "title": "Coasters, set of 6",
+    "status": "placed",
+    "total_minor": 58000,
+    "currency": "INR",
+    "placed_at": "2026-10-14T11:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-13",
+        "name": "Coasters, set of 6",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1014",
+    "order_number": "A-1014",
+    "title": "Oolong sampler",
+    "status": "shipped",
+    "total_minor": 61700,
+    "currency": "INR",
+    "placed_at": "2026-10-15T12:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-14",
+        "name": "Oolong sampler",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1015",
+    "order_number": "A-1015",
+    "title": "Assam tea, 500 g",
+    "status": "placed",
+    "total_minor": 65400,
+    "currency": "INR",
+    "placed_at": "2026-10-16T13:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-15",
+        "name": "Assam tea, 500 g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1016",
+    "order_number": "A-1016",
+    "title": "Ceramic mug",
+    "status": "shipped",
+    "total_minor": 69100,
+    "currency": "INR",
+    "placed_at": "2026-10-17T14:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": "https://track.example.com/A-1016",
+    "items": [
+      {
+        "sku": "SKU-16",
+        "name": "Ceramic mug",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1017",
+    "order_number": "A-1017",
+    "title": "Chai masala",
+    "status": "delivered",
+    "total_minor": 72800,
+    "currency": "INR",
+    "placed_at": "2026-10-18T15:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-17",
+        "name": "Chai masala",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1018",
+    "order_number": "A-1018",
+    "title": "Steel tumbler",
+    "status": "placed",
+    "total_minor": 76500,
+    "currency": "INR",
+    "placed_at": "2026-10-19T16:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-18",
+        "name": "Steel tumbler",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1019",
+    "order_number": "A-1019",
+    "title": "Pour-over kettle",
+    "status": "shipped",
+    "total_minor": 80200,
+    "currency": "INR",
+    "placed_at": "2026-10-20T17:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-19",
+        "name": "Pour-over kettle",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1020",
+    "order_number": "A-1020",
+    "title": "Darjeeling tea, 250 g",
+    "status": "placed",
+    "total_minor": 83900,
+    "currency": "INR",
+    "placed_at": "2026-10-21T08:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-20",
+        "name": "Darjeeling tea, 250 g",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1021",
+    "order_number": "A-1021",
+    "title": "Tea strainer",
+    "status": "shipped",
+    "total_minor": 87600,
+    "currency": "INR",
+    "placed_at": "2026-10-22T09:00:00.000Z",
+    "note": null,
+    "tracking_url": "https://track.example.com/A-1021",
+    "items": [
+      {
+        "sku": "SKU-21",
+        "name": "Tea strainer",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1022",
+    "order_number": "A-1022",
+    "title": "Cardamom pods",
+    "status": "delivered",
+    "total_minor": 91300,
+    "currency": "INR",
+    "placed_at": "2026-10-23T10:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-22",
+        "name": "Cardamom pods",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1023",
+    "order_number": "A-1023",
+    "title": "Bamboo tray",
+    "status": "placed",
+    "total_minor": 95000,
+    "currency": "INR",
+    "placed_at": "2026-10-24T11:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-23",
+        "name": "Bamboo tray",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1024",
+    "order_number": "A-1024",
+    "title": "Honey, 1 kg",
+    "status": "shipped",
+    "total_minor": 98700,
+    "currency": "INR",
+    "placed_at": "2026-10-25T12:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-24",
+        "name": "Honey, 1 kg",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1025",
+    "order_number": "A-1025",
+    "title": "Green tea, 100 bags",
+    "status": "placed",
+    "total_minor": 12400,
+    "currency": "INR",
+    "placed_at": "2026-10-26T13:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-25",
+        "name": "Green tea, 100 bags",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1026",
+    "order_number": "A-1026",
+    "title": "Ginger biscuits",
+    "status": "shipped",
+    "total_minor": 16100,
+    "currency": "INR",
+    "placed_at": "2026-10-27T14:00:00.000Z",
+    "note": null,
+    "tracking_url": "https://track.example.com/A-1026",
+    "items": [
+      {
+        "sku": "SKU-26",
+        "name": "Ginger biscuits",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1027",
+    "order_number": "A-1027",
+    "title": "Glass teapot",
+    "status": "delivered",
+    "total_minor": 19800,
+    "currency": "INR",
+    "placed_at": "2026-10-28T15:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-27",
+        "name": "Glass teapot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1028",
+    "order_number": "A-1028",
+    "title": "Coasters, set of 6",
+    "status": "placed",
+    "total_minor": 23500,
+    "currency": "INR",
+    "placed_at": "2026-10-01T16:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-28",
+        "name": "Coasters, set of 6",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1029",
+    "order_number": "A-1029",
+    "title": "Oolong sampler",
+    "status": "shipped",
+    "total_minor": 27200,
+    "currency": "INR",
+    "placed_at": "2026-10-02T17:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-29",
+        "name": "Oolong sampler",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1030",
+    "order_number": "A-1030",
+    "title": "Assam tea, 500 g",
+    "status": "placed",
+    "total_minor": 30900,
+    "currency": "INR",
+    "placed_at": "2026-10-03T08:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-30",
+        "name": "Assam tea, 500 g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1031",
+    "order_number": "A-1031",
+    "title": "Ceramic mug",
+    "status": "shipped",
+    "total_minor": 34600,
+    "currency": "INR",
+    "placed_at": "2026-10-04T09:00:00.000Z",
+    "note": null,
+    "tracking_url": "https://track.example.com/A-1031",
+    "items": [
+      {
+        "sku": "SKU-31",
+        "name": "Ceramic mug",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1032",
+    "order_number": "A-1032",
+    "title": "Chai masala",
+    "status": "delivered",
+    "total_minor": 38300,
+    "currency": "INR",
+    "placed_at": "2026-10-05T10:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-32",
+        "name": "Chai masala",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1033",
+    "order_number": "A-1033",
+    "title": "Steel tumbler",
+    "status": "placed",
+    "total_minor": 42000,
+    "currency": "INR",
+    "placed_at": "2026-10-06T11:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-33",
+        "name": "Steel tumbler",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1034",
+    "order_number": "A-1034",
+    "title": "Pour-over kettle",
+    "status": "shipped",
+    "total_minor": 45700,
+    "currency": "INR",
+    "placed_at": "2026-10-07T12:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-34",
+        "name": "Pour-over kettle",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1035",
+    "order_number": "A-1035",
+    "title": "Darjeeling tea, 250 g",
+    "status": "placed",
+    "total_minor": 49400,
+    "currency": "INR",
+    "placed_at": "2026-10-08T13:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-35",
+        "name": "Darjeeling tea, 250 g",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1036",
+    "order_number": "A-1036",
+    "title": "Tea strainer",
+    "status": "shipped",
+    "total_minor": 53100,
+    "currency": "INR",
+    "placed_at": "2026-10-09T14:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": "https://track.example.com/A-1036",
+    "items": [
+      {
+        "sku": "SKU-36",
+        "name": "Tea strainer",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1037",
+    "order_number": "A-1037",
+    "title": "Cardamom pods",
+    "status": "delivered",
+    "total_minor": 56800,
+    "currency": "INR",
+    "placed_at": "2026-10-10T15:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-37",
+        "name": "Cardamom pods",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1038",
+    "order_number": "A-1038",
+    "title": "Bamboo tray",
+    "status": "placed",
+    "total_minor": 60500,
+    "currency": "INR",
+    "placed_at": "2026-10-11T16:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-38",
+        "name": "Bamboo tray",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1039",
+    "order_number": "A-1039",
+    "title": "Honey, 1 kg",
+    "status": "shipped",
+    "total_minor": 64200,
+    "currency": "INR",
+    "placed_at": "2026-10-12T17:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-39",
+        "name": "Honey, 1 kg",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1040",
+    "order_number": "A-1040",
+    "title": "Green tea, 100 bags",
+    "status": "placed",
+    "total_minor": 67900,
+    "currency": "INR",
+    "placed_at": "2026-10-13T08:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-40",
+        "name": "Green tea, 100 bags",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1041",
+    "order_number": "A-1041",
+    "title": "Ginger biscuits",
+    "status": "shipped",
+    "total_minor": 71600,
+    "currency": "INR",
+    "placed_at": "2026-10-14T09:00:00.000Z",
+    "note": null,
+    "tracking_url": "https://track.example.com/A-1041",
+    "items": [
+      {
+        "sku": "SKU-41",
+        "name": "Ginger biscuits",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1042",
+    "order_number": "A-1042",
+    "title": "Glass teapot",
+    "status": "delivered",
+    "total_minor": 75300,
+    "currency": "INR",
+    "placed_at": "2026-10-15T10:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-42",
+        "name": "Glass teapot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "1043",
+    "order_number": "A-1043",
+    "title": "Coasters, set of 6",
+    "status": "placed",
+    "total_minor": 79000,
+    "currency": "INR",
+    "placed_at": "2026-10-16T11:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-43",
+        "name": "Coasters, set of 6",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "1044",
+    "order_number": "A-1044",
+    "title": "Oolong sampler",
+    "status": "shipped",
+    "total_minor": 82700,
+    "currency": "INR",
+    "placed_at": "2026-10-17T12:00:00.000Z",
+    "note": "Call before delivery",
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-44",
+        "name": "Oolong sampler",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "1045",
+    "order_number": "A-1045",
+    "title": "Assam tea, 500 g",
+    "status": "placed",
+    "total_minor": 86400,
+    "currency": "INR",
+    "placed_at": "2026-10-18T13:00:00.000Z",
+    "note": null,
+    "tracking_url": null,
+    "items": [
+      {
+        "sku": "SKU-45",
+        "name": "Assam tea, 500 g",
+        "qty": 1
+      }
+    ]
+  }
+]

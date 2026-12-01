@@ -1,0 +1,8 @@
+include: package:lints/recommended.yaml
+
+linter:
+  rules:
+    # Session 19, "Async mistakes Kotlin developers make in Dart"
+    - unawaited_futures
+    - prefer_const_constructors
+    - prefer_final_locals

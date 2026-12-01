@@ -1,0 +1,50 @@
+# Repo CI: builds every Android project and runs its unit tests (session 29).
+name: Android
+on:
+  pull_request:
+    paths: ['android/**', 'shipping/s27-janky-list/**', 'shipping/s28-vulnerable-apk/**', '.github/workflows/android.yml']
+  push:
+    branches: [main]
+    paths: ['android/**', 'shipping/s27-janky-list/**', 'shipping/s28-vulnerable-apk/**', '.github/workflows/android.yml']
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - android/s10-process-death/solution
+          - android/s11-compose/solution
+          - android/s12-state/solution
+          - android/s13-navigation/solution
+          - android/s14-flow-search/solution
+          - android/s15-networking/solution
+          - android/s16-offline/solution
+          - android/s17-hilt/solution
+          - android/s18-background-sync/solution
+          - android/s10-process-death/starter
+          - android/s11-compose/starter
+          - android/s12-state/starter
+          - android/s13-navigation/starter
+          - android/s14-flow-search/starter
+          - android/s15-networking/starter
+          - android/s16-offline/starter
+          - android/s17-hilt/starter
+          - android/s18-background-sync/starter
+          - shipping/s27-janky-list/android/solution
+          - shipping/s27-janky-list/android/starter
+          - shipping/s28-vulnerable-apk/fixed
+          - shipping/s28-vulnerable-apk/vulnerable
+    defaults:
+      run:
+        working-directory: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: bash ./gradlew testDebugUnitTest assembleDebug --console=plain

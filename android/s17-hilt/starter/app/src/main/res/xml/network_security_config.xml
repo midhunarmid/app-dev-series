@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Production default: HTTPS only. -->
+    <base-config cleartextTrafficPermitted="false" />
+
+    <!-- The mock server runs over plain HTTP on your machine. 10.0.2.2 is the host
+         as seen from the Android emulator. Never ship an exception like this for real hosts. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>
