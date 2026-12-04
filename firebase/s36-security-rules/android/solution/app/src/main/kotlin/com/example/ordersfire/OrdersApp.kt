@@ -1,0 +1,21 @@
+package com.example.ordersfire
+
+import android.app.Application
+import com.google.firebase.Firebase
+import com.google.firebase.auth.auth
+import com.google.firebase.firestore.firestore
+
+class OrdersApp : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        // FirebaseApp has already started itself from google-services.json.
+        if (BuildConfig.USE_EMULATORS) useEmulators()
+    }
+
+    /** Session 32: must run before any other call to each product. */
+    private fun useEmulators() {
+        val host = "10.0.2.2" // the laptop, seen from the Android emulator
+        Firebase.auth.useEmulator(host, 9099)
+        Firebase.firestore.useEmulator(host, 8080)
+    }
+}

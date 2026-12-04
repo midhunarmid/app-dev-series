@@ -41,6 +41,7 @@ app (session 18), and again in Flutter (sessions 21–26).
 | 28 | Mobile app security | [shipping/s28-vulnerable-apk](shipping/s28-vulnerable-apk) | [gist](https://gist.github.com/midhunarmid/310f08d5d72104c8d28b4a0ad0a25bfc) |
 | 29 | CI/CD for mobile | [shipping/s29-ci](shipping/s29-ci) | [gist](https://gist.github.com/midhunarmid/21193c69f6e5ea0b619035b8e53b47d3) |
 | 30 | Publishing and life after launch | [shipping/s30-release-plan](shipping/s30-release-plan) | [gist](https://gist.github.com/midhunarmid/a9c114b07718852ffdc51b970e2f317a) |
+| 32–43 | **Firebase module**: setup, auth, Firestore, rules, Storage, Functions, FCM, Crashlytics, Remote Config, App Check, AI Logic | [firebase/](firebase) | see [firebase/README.md](firebase/README.md) |
 
 Sessions without a project folder still have their slide code as gists:
 [04 App architecture](https://gist.github.com/midhunarmid/efe61a2b9a4580c39f29a9796446d45e) · [06 APIs](https://gist.github.com/midhunarmid/9a7884a0ab8d47d65930363e40e3af04) · [09 Kotlin](https://gist.github.com/midhunarmid/8ea9846a5d552a5fc45cb2b02ae1ad91) · [31 Debugging Flutter in VS Code](https://gist.github.com/midhunarmid/a93ca480af0f1c7588ab3c46b793c001).

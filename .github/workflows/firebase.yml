@@ -1,0 +1,66 @@
+# Repo CI for the Firebase module (sessions 32-43): the backend against the emulators,
+# and every Flutter and Android solution. No secrets: everything uses the demo-orders project.
+name: Firebase
+on:
+  pull_request:
+    paths: ['firebase/**', 'android/gradle/libs.versions.toml', '.github/workflows/firebase.yml']
+  push:
+    branches: [main]
+    paths: ['firebase/**', 'android/gradle/libs.versions.toml', '.github/workflows/firebase.yml']
+concurrency:
+  group: firebase-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firebase/backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }   # the emulators run on the JVM
+      - run: npm ci && npm --prefix functions ci
+      - run: npm run build:functions
+      - run: npx -y firebase-tools@latest emulators:exec --only auth,firestore,storage,functions
+             --project demo-orders "npm test"
+
+  flutter:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        session: [s32-setup, s33-auth, s34-firestore-model, s35-firestore-app, s36-security-rules,
+                  s37-storage, s38-functions, s39-fcm, s40-crashlytics-perf, s41-analytics-config,
+                  s42-app-check, s43-ai-logic]
+    defaults:
+      run:
+        working-directory: firebase/${{ matrix.session }}/flutter/solution
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
+
+  android:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        session: [s32-setup, s33-auth, s34-firestore-model, s35-firestore-app, s36-security-rules,
+                  s37-storage, s38-functions, s39-fcm, s40-crashlytics-perf, s41-analytics-config,
+                  s42-app-check, s43-ai-logic]
+    defaults:
+      run:
+        working-directory: firebase/${{ matrix.session }}/android/solution
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: bash ./gradlew testDebugUnitTest assembleDebug --console=plain

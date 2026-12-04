@@ -1,0 +1,26 @@
+rules_version = '2';
+
+// Session 36 exercise: start locked, then open exactly what the app needs.
+// Run the tests with: npm run test:emulators
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // TODO 1: helper functions: signedIn(), isSelf(uid), isStaff(), owns(order), changed()
+
+    // TODO 2: users/{uid}: get your own; create with known fields and server time;
+    //         update only displayName and shippingAlerts. tokens and cart: your own.
+
+    // TODO 3: products: get for anyone; list only with a limit of 50 or less.
+
+    // TODO 4: orders: get and list for owners and staff.
+    //         create: validNewOrder() (owner, fields, status, sizes, currency, server time)
+    //         update: owners edit the note; staff change the status. No deletes.
+
+    // TODO 5: orders/{orderId}/events: read if you can read the parent order.
+
+    // Locked: nothing is allowed until you say so.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

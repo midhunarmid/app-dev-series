@@ -1,0 +1,20 @@
+{
+  "_comment": "A demo- project: it only exists in the Emulator Suite. Replace with your dev project's file.",
+  "project_info": {
+    "project_number": "123456789000",
+    "project_id": "demo-orders",
+    "storage_bucket": "demo-orders.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789000:android:0123456789abcdef",
+        "android_client_info": { "package_name": "com.example.ordersfire" }
+      },
+      "oauth_client": [],
+      "api_key": [ { "current_key": "demo-api-key-not-real" } ],
+      "services": { "appinvite_service": { "other_platform_oauth_client": [] } }
+    }
+  ],
+  "configuration_version": "1"
+}

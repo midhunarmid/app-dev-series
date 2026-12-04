@@ -1,0 +1,23 @@
+rules_version = '2';
+
+// Storage rules for order photos (session 37). Tests: tests/storage.rules.test.ts.
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isOwner(uid) { return request.auth != null && request.auth.uid == uid; }
+    function isStaff() { return request.auth != null && request.auth.token.role == 'staff'; }
+
+    match /users/{uid}/orders/{orderId}/{photoId} {
+      function orderIsMine() {
+        return firestore.get(
+          /databases/(default)/documents/orders/$(orderId)
+        ).data.ownerId == request.auth.uid;
+      }
+
+      allow read: if isOwner(uid) || isStaff();
+      allow create: if isOwner(uid) && orderIsMine()
+        && request.resource.size < 5 * 1024 * 1024
+        && request.resource.contentType.matches('image/(jpeg|png|webp)');
+      allow update, delete: if false;   // new photo, new ID; clean-up is server-side
+    }
+  }
+}
